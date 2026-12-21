@@ -9,13 +9,13 @@ the differences in temperature suitability between species grouped by pollinatio
 determine if mean annual temperature or another bioclimatic variable best separated the groups.
 Background, methods, results, and a discussion can all be found in the jupyter script linked below.
 
-[Link to Script](docs/FInal_Project_Stuff/More_Organized_Sedge_Data-Copy1.ipynb)
+[Link to Script](BIO597-SpatialBiodiversity/docs/FInal_Project_Stuff/More_Organized_Sedge_Data-Copy1.ipynb)
 
 **Geographically Data for Species Observations**
 
 The geographically data is a csv file downloaded from GBIF or the Global Biodiversity Information Facility. See the link to the file below. The jupyter script has details of the specific arguments that were used to select data from the GBIF website.
 
-[Geographical Data](docs/FInal_Project_Stuff/0031348-260928105237408.csv)
+[Geographical Data](BIO597-SpatialBiodiversity/docs/FInal_Project_Stuff/0031348-260928105237408.csv)
 
 **Bioclimatic Variables**
 
