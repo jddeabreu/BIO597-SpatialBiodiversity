@@ -1,4 +1,4 @@
-This foldier contains the geographically data and the script for a final project the the graduate class BIO 597 Sptail Biodiversity.
+This folder contains the geographically data and the script for a final project the the graduate class BIO 597 Sptail Biodiversity.
 
 **Overview of Project**
 
