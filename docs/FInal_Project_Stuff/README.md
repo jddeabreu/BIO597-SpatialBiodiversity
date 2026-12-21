@@ -15,7 +15,7 @@ Background, methods, results, and a discussion can all be found in the jupyter s
 
 The geographically data is a csv file downloaded from GBIF or the Global Biodiversity Information Facility. See the link to the file below. The jupyter script has details of the specific arguments that were used to select data from the GBIF website.
 
-[Geographical Data](jddeabreu/BIO597-SpatialBiodiversity/blob/main/docs/FInal_Project_Stuff/0031348-260928105237408.csv)
+[Geographical Data](0031348-260928105237408.csv)
 
 **Bioclimatic Variables**
 
