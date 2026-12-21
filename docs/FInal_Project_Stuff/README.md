@@ -8,7 +8,7 @@ warm climates where pollinators are more prevalent and canopies are less open. M
 the differences in temperature suitability between species grouped by pollination strategy and to 
 determine if mean annual temperature or another bioclimatic variable best separated the groups.
 Background, methods, results, and a discussion can all be found in the jupyter script linked below.
-
+[Link to Script](docs/FInal_Project_Stuff/More_Organized_Sedge_Data-Copy1.ipynb)
 
 **Geographically Data for Species Observations**
 
